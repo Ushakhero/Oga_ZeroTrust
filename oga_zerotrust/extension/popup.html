@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <span class="shield-icon">🛡️</span>
+    <div>
+      <div class="title">Oga_ZeroTrust</div>
+      <div class="subtitle">Real-time scam protection</div>
+    </div>
+  </div>
+
+  <div id="authSection">
+    <div id="loginView">
+      <div class="field">
+        <input type="email" id="loginEmail" placeholder="Email">
+      </div>
+      <div class="field">
+        <input type="password" id="loginPassword" placeholder="Password">
+      </div>
+      <button id="loginBtn" class="primary-btn">Log In</button>
+      <div class="switch-link">No account? <a href="#" id="showSignup">Sign up</a></div>
+      <div id="loginError" class="error-text"></div>
+    </div>
+
+    <div id="signupView" style="display:none">
+      <div class="field">
+        <input type="email" id="signupEmail" placeholder="Email">
+      </div>
+      <div class="field">
+        <input type="password" id="signupPassword" placeholder="Password (min 8 characters)">
+      </div>
+      <button id="signupBtn" class="primary-btn">Create Account</button>
+      <div class="switch-link">Have an account? <a href="#" id="showLogin">Log in</a></div>
+      <div id="signupError" class="error-text"></div>
+    </div>
+  </div>
+
+  <div id="mainSection" style="display:none">
+    <div class="user-bar">
+      <span id="userEmail"></span>
+      <a href="#" id="logoutLink">Log out</a>
+    </div>
+
+    <div class="section-label">This page</div>
+    <div id="siteStatus" class="status-card status-unknown">
+      <div class="status-title">Checking...</div>
+      <div class="status-detail"></div>
+    </div>
+
+    <div class="section-label">Check a suspicious message</div>
+    <textarea id="messageInput" placeholder="Paste a suspicious message, email, or DM here..."></textarea>
+    <button id="analyzeBtn" class="primary-btn">Analyze</button>
+    <div id="messageResult"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
